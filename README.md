@@ -73,8 +73,8 @@ Gosto de entender o que acontece por trás das operações, conectar diferentes 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LinsD3v&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LinsD3v&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="./profile/stats.svg" />
+<img height="165" src="./profile/top-langs.svg" />
 
 </div>
 
